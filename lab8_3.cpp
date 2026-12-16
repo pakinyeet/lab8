@@ -2,8 +2,21 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+    char result;
+	if(x<91 && x>64)
+	{
+	   	if(x=='A'){
+	    result='Z';
+	}
+		else{
+	    result=x-1;
+	}}
+	else{
+	    result='0';
+	}
+	return result;
 }
+    
 
 int main(){
 	//Test Case
